@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf4ef">
+  <title>EmoKu — Ruang untuk Memahami Diri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+
+  <main id="authView" class="auth-shell">
+    <section class="auth-visual">
+      <div class="brand brand-light"><span class="brand-mark">e</span><span>EmoKu</span></div>
+      <div class="visual-copy">
+        <span class="eyebrow">RUANG AMAN UNTUK DIRIMU</span>
+        <h1>Kenali perasaanmu,<br><em>rawat dirimu.</em></h1>
+        <p>Tak apa jika hari ini terasa berat. Mulai dari satu langkah kecil untuk memahami apa yang sedang kamu rasakan.</p>
+      </div>
+      <div class="visual-note"><span>✳</span><div><b>Setiap emosi punya cerita.</b><small>Di sini, kamu boleh mengenalinya tanpa dihakimi.</small></div></div>
+      <div class="decor decor-one"></div><div class="decor decor-two"></div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-top"><span class="brand"><span class="brand-mark">e</span><span>EmoKu</span></span><span class="tiny-pill">BK BIDANG PRIBADI</span></div>
+      <div class="auth-content">
+        <span class="eyebrow">SELAMAT DATANG</span>
+        <h2>Masuk ke ruang<br>EmoKu kamu.</h2>
+        <p class="muted">Gunakan akun yang telah diberikan oleh sekolah.</p>
+        <form id="loginForm" class="form-stack">
+          <label>Masuk sebagai
+            <select id="role" required>
+              <option value="siswa">Siswa</option>
+              <option value="bk">Guru BK</option>
+              <option value="admin">Admin</option>
+            </select>
+          </label>
+          <label>Nama pengguna
+            <input id="username" autocomplete="username" placeholder="Masukkan username" required>
+          </label>
+          <label>Kata sandi
+            <div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required><button type="button" class="show-pass" id="togglePass">Lihat</button></div>
+          </label>
+          <button class="btn btn-primary btn-full" type="submit">Masuk ke EmoKu <span>→</span></button>
+        </form>
+        <div class="privacy-line"><span>♧</span> Catatan emosimu bersifat pribadi. Kamu yang menentukan apa yang dibagikan.</div>
+        <details class="demo-login"><summary>Lihat akun demo untuk mencoba</summary>
+          <div class="demo-grid">
+            <p><b>Siswa</b><br>Username: siswa<br>Password: siswa123</p>
+            <p><b>Guru BK</b><br>Username: guru<br>Password: guru123</p>
+            <p><b>Admin</b><br>Username: admin<br>Password: admin123</p>
+          </div>
+        </details>
+      </div>
+      <footer class="auth-footer">EmoKu · Teman kecil untuk memahami emosi</footer>
+    </section>
+  </main>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand sidebar-brand" href="#"><span class="brand-mark">e</span><span>EmoKu</span></a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav id="sideNav"></nav>
+      <div class="sidebar-bottom">
+        <div class="side-help"><span class="help-icon">♡</span><b>Butuh bantuan?</b><small>Kamu tidak harus menghadapi semuanya sendiri.</small><button class="text-btn" data-page="emergency">Lihat bantuan →</button></div>
+        <button id="logoutBtn" class="logout-btn">↪ <span>Keluar akun</span></button>
+      </div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar">
+        <button id="mobileMenu" class="mobile-menu">☰</button>
+        <div><span class="top-kicker">RUANG TUMBUH EMOKU</span><div class="top-title" id="pageTitle">Beranda</div></div>
+        <div class="profile-chip"><div class="avatar" id="avatar">S</div><div><b id="profileName">Siswa</b><small id="profileRole">Siswa</small></div></div>
+      </header>
+      <main id="pageContent" class="page-content"></main>
+      <footer class="main-footer">EmoKu · Kenali, pahami, dan kelola emosimu dengan lebih baik.</footer>
+    </section>
+  </div>
+  <script src="app.js"></script>
+  <div class="sidebar-bottom">
+    <div class="side-help">
+        <span class="help-icon">♡</span>
+        <b>Butuh bantuan?</b>
+        <small>Kamu tidak harus menghadapi semuanya sendiri.</small>
+        <button class="text-btn" data-page="emergency">Lihat bantuan →</button>
+    
+</div>
+</body>
+</html>
